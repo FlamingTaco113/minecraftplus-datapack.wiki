@@ -54,7 +54,7 @@
     <td style="vertical-align: top; padding-left: 20px;">
 
 # Kiwi Bird
-The Kiwi Bird is a passive mob found in jungle biomes
+The Kiwi Bird is a passive mob found in jungle biomes.
 
 ## Drops
 ### On Death
