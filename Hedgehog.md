@@ -38,16 +38,13 @@
           <td style="padding: 2px 5px; text-align: center;">Animal</td>
         </tr>
         <tr>
-          <td style="padding: 2px 5px; text-align: center;"><b>Attack strength</b></td>
-          <td style="padding: 2px 5px; text-align: center;">2♥</td>
-        </tr>
-        <tr>
           <td style="padding: 2px 5px; text-align: center;"><b>Speed</b></td>
-          <td style="padding: 2px 5px; text-align: center;">1</td>
+          <td style="padding: 2px 5px; text-align: center;">0.7</td>
         </tr>
         <tr>
           <td style="padding: 2px 5px; text-align: center;"><b>Spawn</b></td>
-          <td style="padding: 2px 5px; text-align: center;"><b>Spawn</b></td>
+          <td style="padding: 2px 5px; text-align: center;"><p>Forests, Plains, Mountains</p></td>
+          </td>
         </tr>
         <tr>
           <td style="padding: 2px 5px; text-align: center;"><b>Usable items</b></td>
