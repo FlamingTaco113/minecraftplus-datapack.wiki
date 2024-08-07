@@ -54,7 +54,7 @@
     <td style="vertical-align: top; padding-left: 20px;">
 
 # Hedgehog
-The Hedgehog is a passive mob found in plains and forest biomes
+The Hedgehog is a passive mob found in plains and forest biomes.
 
 ## Drops
 ### On Death
