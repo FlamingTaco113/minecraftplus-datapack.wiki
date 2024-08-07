@@ -12,7 +12,7 @@
 - [Raccoon](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Raccoon)
 
 ## Neutral Mobs
-- Alligator
+- [Alligator](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Alligator)
 - Crab
 - Ender Wolf
 
