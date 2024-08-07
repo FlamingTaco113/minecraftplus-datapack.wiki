@@ -15,7 +15,7 @@
         <tr>
           <td colspan="2">
             <p align="center">
-              <img src="HEDGEHOGSPAWNEGGHERE" alt="Hedgehog Spawn Egg" />
+              <img src="https://github.com/user-attachments/assets/300bd8ea-a736-405e-a374-384f304952b2" alt="Hedgehog Spawn Egg" />
               <br>Hedgehog Spawn Egg
             </p>
           </td>
