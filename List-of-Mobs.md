@@ -8,8 +8,8 @@
 ## Passive Mobs
 - [Hedgehog](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Hedgehog)
 - [Kiwi Bird](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Kiwi-Bird)
-- Mouse
-- Raccoon
+- [Mouse](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Mouse)
+- [Raccoon](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Raccoon)
 
 ## Neutral Mobs
 - Alligator
