@@ -53,7 +53,7 @@
       </table>
     <td style="vertical-align: top; padding-left: 20px;">
 
-# Hedgehog
+# Kiwi Bird
 The Kiwi Bird is a passive mob found in jungle biomes
 
 ## Drops
