@@ -63,7 +63,7 @@
       </table>
     <td style="vertical-align: top; padding-left: 20px;">
 
-# Mouse
+# Alligator
 Alligators are passive mobs found in swamp biomes.
 
 ## Drops
