@@ -64,7 +64,7 @@
     <td style="vertical-align: top; padding-left: 20px;">
 
 # Alligator
-Alligators are passive mobs found in swamp biomes.
+Alligators are neutral mobs found in swamp biomes.
 
 ## Drops
 ### On Death
