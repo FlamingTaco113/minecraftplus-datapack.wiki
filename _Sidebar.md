@@ -2,5 +2,5 @@
 ## Home
 ### Advancements
 ### Items
-### Mobs
+### [Mobs](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/List-of-Mobs)
 ### Structures
