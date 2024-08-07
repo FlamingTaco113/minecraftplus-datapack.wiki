@@ -43,7 +43,7 @@
         </tr>
         <tr>
           <td style="padding: 2px 5px; text-align: center;"><b>Spawn</b></td>
-          <td style="padding: 2px 5px; text-align: center;"><p>Forests, Plains, Mountains</p></td>
+          <td style="padding: 2px 5px; text-align: center;"><p>Forests, Plains</p></td>
           </td>
         </tr>
         <tr>
