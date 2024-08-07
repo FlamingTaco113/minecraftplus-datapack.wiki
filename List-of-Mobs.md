@@ -1,0 +1,27 @@
+<p align="center">
+    <img width="1023" src="https://github.com/user-attachments/assets/9b541d90-f77c-4d34-866b-e220d717220c"
+ alt="minecraftplus_wiki_title">
+</p>
+
+<h1 align="center"><b>List of Mobs</b></p>
+
+## Passive Mobs
+- Hedgehog
+- Kiwi Bird
+- Mouse
+- Raccoon
+
+## Neutral Mobs
+- Alligator
+- Crab
+- Ender Wolf
+
+
+## Hostile Mobs
+- Moss Walker
+- Pirates
+
+### Miniboss Mobs
+- Illusioner
+- Sorcerer
+- Witch Doctor
