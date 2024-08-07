@@ -7,7 +7,7 @@
 
 ## Passive Mobs
 - [Hedgehog](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Hedgehog)
-- Kiwi Bird
+- [Kiwi Bird](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Kiwi-Bird)
 - Mouse
 - Raccoon
 
