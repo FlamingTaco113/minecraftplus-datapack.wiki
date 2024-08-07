@@ -6,7 +6,7 @@
 <h1 align="center"><b>List of Mobs</b></p>
 
 ## Passive Mobs
-- Hedgehog
+- [Hedgehog](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Hedgehog)
 - Kiwi Bird
 - Mouse
 - Raccoon
