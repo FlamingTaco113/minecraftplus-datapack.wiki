@@ -51,17 +51,17 @@
           <td style="padding: 2px 5px; text-align: center;"><b>None</b></td>
         </tr>
       </table>
-    </td>
     <td style="vertical-align: top; padding-left: 20px;">
-      This is the text that will appear beside the table. You can write anything you want here.
-      You can also include Markdown formatting for **bold** or *italic* text, lists, and other elements.
 
-      ### Additional Information
-      - Point 1
-      - Point 2
-      - Point 3
+# Hedgehog
+The Hedgehog is a passive mob found in plains and forest biomes
 
-      More text can go here as needed.
-    </td>
+## Drops
+### On Death
+A hedgehog drops:
+- 1-3 experience points
+
+## Behaviour
+Hedgehogs will wander aimlessly. When harmed, hedgehogs will flee for a few seconds.
   </tr>
 </table>
