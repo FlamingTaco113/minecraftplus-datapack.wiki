@@ -87,16 +87,20 @@
     <td style="vertical-align: top; padding-left: 20px;">
 
 # Ender Wolf
-Ender Wolfs are neutral mobs found in swamp biomes.
+Ender wolves are neutral mobs and cannot naturally spawn into the world.
 
 ## Drops
 ### On Death
 An Ender Wolf drops:
-- 1-3 scales
 - 1-3 experience points
+###
+On successful breeding
+- 1-7 experience points
 
-## Behaviour
-Ender Wolfs will wander aimlessly, and attack mobs and players within 1.5 blocks of it's jaw. When harmed, Ender Wolfs will flee for a few seconds.
+## Appearance
+Ender wolves have a color scheme similar to enderman, as well as emitting purple particles.
+## Obtaining an Ender Wolf Variant
+Ender wolves can be obtained by feeding a tamed or untamed wolf in the End Dimension a chorus fruit.
 
   </tr>
 </table>
