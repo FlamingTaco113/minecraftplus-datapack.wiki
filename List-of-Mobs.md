@@ -18,7 +18,7 @@
 
 
 ## Hostile Mobs
-- Moss Walker
+- [Moss Walker](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Moss-Walker)
 - Pirates
 
 ### Miniboss Mobs
