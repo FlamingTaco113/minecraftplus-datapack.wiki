@@ -22,6 +22,6 @@
 - Pirates
 
 ### Miniboss Mobs
-- Illusioner
-- Sorcerer
-- Witch Doctor
+- [Illusioner](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Illusioner)
+- [Sorcerer](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Sorcerer)
+- [Labyrinth Keeper](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Labyrinth-Keeper)
