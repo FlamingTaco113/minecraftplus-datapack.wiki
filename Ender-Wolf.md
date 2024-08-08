@@ -100,7 +100,7 @@ On successful breeding
 ## Appearance
 Ender wolves have a color scheme similar to enderman, as well as emitting purple particles.
 ## Obtaining an Ender Wolf Variant
-Ender wolves can be obtained by feeding a tamed or untamed wolf in the End Dimension a chorus fruit.
+Ender wolves can be obtained by feeding a tamed or untamed wolf in the End Dimension, a chorus fruit.
 
   </tr>
 </table>
