@@ -13,8 +13,8 @@
 
 ## Neutral Mobs
 - [Alligator](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Alligator)
-- Crab
-- Ender Wolf
+- [Crab](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Crab)
+- [Ender Wolf](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Ender-Wolf)
 
 
 ## Hostile Mobs
