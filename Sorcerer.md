@@ -37,8 +37,7 @@
           <td style="padding: 2px 5px; text-align: center;"><b>Attack Strength</b></td>
           <td colspan="2">
             <p align="center">
-              <img src="https://github.com/user-attachments/assets/6cbb1699-fae1-4ca8-b224-33e45ce09a65" alt="Heart Icon" />
-              <img src="https://github.com/user-attachments/assets/6cbb1699-fae1-4ca8-b224-33e45ce09a65" alt="Heart Icon" />
+              <img src="https://github.com/user-attachments/assets/7e725470-8fb1-4127-a467-80b363d1dc5a" alt="Heart Icon Half"/>
             </p>
           </td>
         </tr>
