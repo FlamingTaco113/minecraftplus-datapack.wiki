@@ -40,7 +40,7 @@ A gold strengthened bow is a ranged weapon that shoots arrows.
 |-------------|----------------|-----------------|
 | Gold Strengthened Bow| Stick+String+<br>Gold Ingot</br>| <img src="https://github.com/user-attachments/assets/2d70ad6b-fea0-4b45-b7ae-164f0bd545e9" alt="Crafting Recipe">|
 ### Mob Loot
-[Illusioners](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Illusioner) drop a [whirlwind](#) enchanted Gold Strengthened Bow upon death.
+[Illusioners](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Illusioner) drop a [whirlwind](#) enchanted gold strengthened bow upon death.
 
   </tr>
 </table>
