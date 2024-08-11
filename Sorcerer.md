@@ -59,7 +59,7 @@ The Sorcerer is a miniboss mob found in the Ruined Well structure.
 ## Drops
 ### On Death
 An Sorcerer drops:
-- Sorcerer's Staff
+- [Sorcerer's Staff](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Sorcerer's-Staff)
 - 1-3 experience points
 
 ## Behaviour
