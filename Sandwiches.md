@@ -44,11 +44,11 @@ Sandwiches are craftable food items which combine the food restoration values of
 ### Crafting
 | Name        | Ingredients    | Crafting recipe |
 |-------------|----------------|-----------------|
-| Steak Sandwich| Steak+Bread| <img src="https://github.com/user-attachments/assets/467d9377-844d-44e7-abe9-d444cad05079" alt="Crafting Recipe"> |
-| Chicken Sandwich| Cooked Chicken+Bread| <img src="https://github.com/user-attachments/assets/9ebd82e3-1774-451a-b5a4-a66c0bc1d6ce" alt="Crafting Recipe"> |
-| Mutton Sandwich| Cooked Mutton+Bread| <img src="https://github.com/user-attachments/assets/55e65cd2-ab7e-488c-b2b0-9a6bfdccb690" alt="Crafting Recipe"> |
-| Pork Sandwich| Cooked Porkchop+Bread| <img src="https://github.com/user-attachments/assets/4e4477be-abb1-4ad3-855b-2c9bc0247fce" alt="Crafting Recipe"> |
-| Rabbit Sandwich| Cooked Rabbit+Bread| <img src="https://github.com/user-attachments/assets/7abb5681-5ff2-46e5-a1a2-38859218972f" alt="Crafting Recipe"> |
+| Steak Sandwich| Steak+<br>Bread</br>| <img src="https://github.com/user-attachments/assets/467d9377-844d-44e7-abe9-d444cad05079" alt="Crafting Recipe"> |
+| Chicken Sandwich| Cooked Chicken+<br>Bread</br>| <img src="https://github.com/user-attachments/assets/9ebd82e3-1774-451a-b5a4-a66c0bc1d6ce" alt="Crafting Recipe"> |
+| Mutton Sandwich| Cooked Mutton+<br>Bread</br>| <img src="https://github.com/user-attachments/assets/55e65cd2-ab7e-488c-b2b0-9a6bfdccb690" alt="Crafting Recipe"> |
+| Pork Sandwich| Cooked Porkchop+<br>Bread</br>| <img src="https://github.com/user-attachments/assets/4e4477be-abb1-4ad3-855b-2c9bc0247fce" alt="Crafting Recipe"> |
+| Rabbit Sandwich| Cooked Rabbit+<br>Bread</br>| <img src="https://github.com/user-attachments/assets/7abb5681-5ff2-46e5-a1a2-38859218972f" alt="Crafting Recipe"> |
 
   </tr>
 </table>
