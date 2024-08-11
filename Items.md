@@ -5,13 +5,13 @@
 
 <h1 align="center"><b>List of Items</b></h1>
 
-- [Alligator Scale]()
-- [Crab Claw]()
-- [Cutlass]()
-- [Gold Strengthened Bow]()
-- [Halberds]()
+- [Alligator Scale](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Alligator-Scale)
+- [Crab Claw](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Crab-Claw)
+- [Cutlass](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Cutlass)
+- [Gold Strengthened Bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Gold-Strengthened-Bow)
+- [Halberds](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Halberds)
 - [Ice Cream]()
-- [Iron Strengthened Bow]()
+- [Iron Strengthened Bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Iron-Strengthened-Bow)
 - [Macahuitl]()
 - [Sandwiches]()
 - [Sorcerer's Staff]()
