@@ -71,7 +71,7 @@ Crabs are neutral mobs found in beach biomes.
 ## Drops
 ### On Death
 An crabdrops:
-- crab claw
+- [crab claw](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Crab-Claw)
 - 1-3 kelp
 - 1-3 experience points
 
