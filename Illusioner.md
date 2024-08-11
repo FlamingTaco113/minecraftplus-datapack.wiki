@@ -50,7 +50,11 @@
         </tr>
         <tr>
           <td style="padding: 2px 5px; text-align: center;"><b>Natural Equipment</b></td>
-          <td style="padding: 2px 5px; text-align: center;"><b>Gold Strengthened Bow</b></td>
+          <td style="padding: 2px 5px; text-align: center;">
+            <a href="https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Gold-Strengthened-Bow" style="text-decoration: none; color: inherit;">
+              <b>Gold Strengthened Bow</b>
+            </a>
+          </td>
         </tr>
       </table>
     <td style="vertical-align: top; padding-left: 20px;">
@@ -61,11 +65,11 @@ The Illusioner is a miniboss mob found in the Woodland Ruins structure.
 ## Drops
 ### On Death
 An Illusioner drops:
-- Gold Strengthened Bow
+- [Gold Strengthened Bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Gold-Strengthened-Bow)
 - 1-3 experience points
 
 ## Reworked Attack
-Illusioners now have a Gold Strengthened Bow with the Whirlwind Enchantment, making it the only viable method of obtaining Whirlwind in the game. The bow attack will now launch the player upward causing fall damage.
+Illusioners now have a [gold strengthened bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Gold-Strengthened-Bow) with the [whirlwind](#) enchantment, making it the only viable method of obtaining Whirlwind in the game. The bow attack will now launch the player upward causing fall damage.
 
   </tr>
 </table>
