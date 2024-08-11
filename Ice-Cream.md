@@ -42,8 +42,8 @@ Ice Creams are craftable food items which give speed 1 for 2 seconds upon consum
 ### Crafting
 | Name        | Ingredients    | Crafting recipe |
 |-------------|----------------|-----------------|
-| Vanilla Ice Cream| Snowball+Wheat+Milk+Sugar| <img src="https://github.com/user-attachments/assets/b4c41cbf-f228-44a8-b072-6d3cee72e87d" alt="Crafting Recipe"> |
-| Chocolate Ice Cream| Snowball+Wheat+Milk+Cocoa Beans| <img src="https://github.com/user-attachments/assets/90d14150-b9e4-43d9-ac9e-aa31e816f7df" alt="Crafting Recipe"> |
+| Vanilla Ice Cream| Snowball+Wheat+<br>Milk+Sugar</br>| <img src="https://github.com/user-attachments/assets/b4c41cbf-f228-44a8-b072-6d3cee72e87d" alt="Crafting Recipe"> |
+| Chocolate Ice Cream| Snowball+Wheat+<br>Milk+Cocoa Beans</br>| <img src="https://github.com/user-attachments/assets/90d14150-b9e4-43d9-ac9e-aa31e816f7df" alt="Crafting Recipe"> |
 
   </tr>
 </table>
