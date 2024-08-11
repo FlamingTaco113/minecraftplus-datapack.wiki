@@ -36,7 +36,7 @@ The Macahuitl is an uncraftable weapon and can only be obtained by killing the [
 
 ## Obtaining
 ### Mob Loot
-[Sorcerer's](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Sorcerer) drop their staff upon death.
+[Labyrinth Keeper's](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Labyrinth-Keeper) drop their macahuitl upon death.
 
 ## Usage
 ### Attacking
