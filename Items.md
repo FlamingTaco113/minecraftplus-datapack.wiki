@@ -3,6 +3,17 @@
  alt="minecraftplus_wiki_title">
 </p>
 
-<h1 align="center"><b>List of Items</b></p>
+<h1 align="center"><b>List of Items</b></h1>
 
-## Weapons
+- [Alligator Scale]()
+- [Crab Claw]()
+- [Cutlass]()
+- [Gold Strengthened Bow]()
+- [Halberds]()
+- [Ice Cream]()
+- [Iron Strengthened Bow]()
+- [Macahuitl]()
+- [Sandwiches]()
+- [Sorcerer's Staff]()
+
+
