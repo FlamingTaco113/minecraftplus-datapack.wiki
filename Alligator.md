@@ -69,7 +69,7 @@ Alligators are neutral mobs found in swamp biomes.
 ## Drops
 ### On Death
 An alligator drops:
-- 1-3 scales
+- 1-3 [alligator scales](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Alligator-Scale)
 - 1-3 experience points
 
 ## Behaviour
