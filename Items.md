@@ -10,10 +10,10 @@
 - [Cutlass](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Cutlass)
 - [Gold Strengthened Bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Gold-Strengthened-Bow)
 - [Halberds](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Halberds)
-- [Ice Cream]()
+- [Ice Cream](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Ice-Cream)
 - [Iron Strengthened Bow](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Iron-Strengthened-Bow)
-- [Macahuitl]()
-- [Sandwiches]()
-- [Sorcerer's Staff]()
+- [Macahuitl](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Macahuitl)
+- [Sandwiches](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Sandwiches)
+- [Sorcerer's Staff](https://github.com/FlamingTaco113/minecraftplus-datapack/wiki/Sorcerer's-Staff)
 
 
