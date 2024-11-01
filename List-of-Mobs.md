@@ -19,7 +19,9 @@
 
 ## Hostile Mobs
 - [Moss Walker](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Moss-Walker)
-- Pirates
+- [Pirates](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Pirates)
+- [Wraith](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Wraith)
+
 
 ### Miniboss Mobs
 - [Illusioner](https://github.com/FlamingTaco113/MinecraftPlus-Datapack/wiki/Illusioner)
