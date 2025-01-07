@@ -63,8 +63,4 @@ Moss walkers are zombies covered in glowberry vines, and can only be found in lu
 An Moss Walker drops:
 - 1-3 Glowberries
 - 1-3 experience points
-###
-On successful breeding
-- 1-7 experience points
-  </tr>
 </table>
